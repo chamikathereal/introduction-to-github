@@ -35,3 +35,10 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Environment secrets & malware drop folders
+.env
+.env.*
+!.env.example
+!.env*.example
+.tmp/
